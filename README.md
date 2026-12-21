@@ -1,9 +1,10 @@
-# Javier Castaño 🌧️
+# Javier Castaño 🤖
 
-**Data Engineer** en banca · Migraciones cloud, pipelines y automatización con mentalidad de producto.
+**Data Engineer** en Banca · Migraciones cloud, pipelines y automatización con mentalidad de producto.
 
-Vengo de 7 años cruzando datos con negocio, finanzas y operaciones —de ahí que me importe tanto que un *dataset* no solo corra, sino que tenga sentido y calidad. Hoy construyo arquitecturas y flujos en entornos exigentes, y en mi tiempo libre me mueve lo mismo que en la ciencia ficción: que los sistemas complejos aguanten el viaje sin romperse.
+Siete años trabajando cerca de negocio, operaciones y reporting me enseñaron dónde duele un dato roto; el salto a analítica y después a ingeniería fue el paso lógico para dejar de parchear a mano y empezar a construir infraestructura.
 
+> *"Todos esos momentos se perderán en el tiempo, como lágrimas en la lluvia."* — Roy Batty
 ---
 
 ### 💾 Core Stack · Data Engineering
