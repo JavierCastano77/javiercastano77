@@ -9,21 +9,15 @@ Siete años trabajando cerca de negocio, operaciones y reporting me enseñaron d
 
 ### 💾 Core Stack · Data Engineering
 
-* **Lenguajes & consulta:**
-  ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-  ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
-  ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-* **Cloud & Lakehouse / DWH:**
-  ![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat&logo=google-cloud&logoColor=white)
-  ![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?style=flat&logo=google-bigquery&logoColor=white)
-  ![Microsoft Fabric](https://img.shields.io/badge/Microsoft_Fabric-0078D4?style=flat&logo=microsoft-fabric&logoColor=white)
-  ![Dremio](https://img.shields.io/badge/Dremio-00AEEF?style=flat&logo=dremio&logoColor=white)
-  ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-* **Entrega & control:**
-  ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-  ![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat&logo=jira&logoColor=white)
-  ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black)
-  ![Looker](https://img.shields.io/badge/Looker-4285F4?style=flat&logo=looker&logoColor=white)
+| Capa | Herramientas | Enfoque |
+| :--- | :--- | :--- |
+| **Lenguajes & consulta** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white) | Scripts, conectores, transformaciones, automatización y *dashboards* propios |
+| **Almacenamiento & Motores** | ![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat&logo=google-cloud&logoColor=white) ![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?style=flat&logo=google-bigquery&logoColor=white) ![Microsoft Fabric](https://img.shields.io/badge/Microsoft_Fabric-0078D4?style=flat&logo=microsoft-fabric&logoColor=white) ![Dremio](https://img.shields.io/badge/Dremio-00AEEF?style=flat&logo=dremio&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white) | Migraciones, *lakehouse*/DWH y consultas analíticas |
+| **Entrega & Control** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white) ![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat&logo=jira&logoColor=white) | Control de cambios, coordinación y despliegue de *dashboards* |
+| **Orquestación & Scheduling** | — | Coordinación de flujos y *pipelines* desatendidos |
+| **Transformación & Modelado como código** | — | SQL versionado, testeado y capas abiertas |
+| **Calidad, Observabilidad & Linaje** | — | *Data Governance*, validación y trazabilidad de esquemas |
+| **Infraestructura & CI/CD** | — | Empaquetado, entornos reproducibles e integración continua |
 
 ---
 
